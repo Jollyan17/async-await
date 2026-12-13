@@ -11,6 +11,33 @@
 <body>
   <h1>Faster with Promise.all</h1>
   <p>Output comes later? This is normal for timers: the Console shows each line when its time has come.</p>
+<!-- async function main(){
+  const stsrt = new Date(); ///1 two solutions
+  await loadUser();  //300ms
+  await loadPosts();  //300ms
+  console.log(rounded(Date.now()));///1 two solutions
+  console.log(rounded(start)); //600ms
+
+  const start2 =Date.now()
+  await Promise.all([loadUser(), loadPosts(), loadPosts()]);
+  console.log(rounded(start2), rounded(start)); // 300ms, 900ms
+  
+//what if 
+  await Promise.race([loadUser(), loadPosts(), loadPosts()]);
+  console.log(rounded(start2), rounded(start)); // 300ms, 900ms
+
+  await Promise.race([loadUser(), loadPosts()]);
+  console.log(rounded(start2), rounded(start)); // 300ms, 900ms
+
+  await Promise.all([loadUser(), loadPosts()]);
+  console.log(rounded(start2), rounded(start)); // 300ms, 900ms
+}
+main();
+
+//your code
+const a = await delay(300,"A");
+Promise.all([delay(300,"A" ),delay(250,"B", ),delay(300,"C", )]).then(console.log)
+Promise.race([delay(300,"A" ),delay(250,"B", )]).then(console.log) -->
 
   <script src="script.js"></script>
 </body>

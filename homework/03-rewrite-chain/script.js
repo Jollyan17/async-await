@@ -30,3 +30,19 @@ function delay(ms, value) {
 //   .finally(() => console.log("Done"));
 
 // your code
+
+async function showOrders() {
+  try {
+    const name = await delay(200, "Aisha");
+    console.log("User: " + name);
+
+    const count = await delay(200, 3);
+    console.log("Orders: " + count);
+  } catch (error) {
+    console.log("Error: " + error.message);
+  } finally {
+    console.log("Done");
+  }
+}
+
+showOrders();

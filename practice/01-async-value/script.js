@@ -10,3 +10,32 @@
 // Hello, Aisha!
 
 // your code
+
+  async function getGreeting() {
+  return "Hello, Jihan!";
+}
+
+const greeting = getGreeting();
+console.log(greeting instanceof Promise); 
+
+greeting.then((value) => console.log(value)); 
+
+
+// or 
+  async function getGreeting(){
+    return "Hello, Jihan!";
+  }
+
+  try{
+    const greeting = getGreeting();
+    console.log(greeting instanceof Promise); //true
+    greeting.then((value) => { console.log(value);
+    });
+  } 
+  catch (error) {
+    console.error("Error:", error);
+  }
+
+  
+
+  

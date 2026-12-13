@@ -24,3 +24,17 @@ function loadPrice(id) {
 }
 
 // your code
+async function getPriceOrZero(id) {
+  try {
+    return await loadPrice(id);
+  } catch (error) {
+    return 0;
+  }
+}
+
+async function main() {
+  console.log(await getPriceOrZero(1));
+  console.log(await getPriceOrZero(99));
+}
+
+main();
